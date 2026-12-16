@@ -1,0 +1,13 @@
+{
+  "pasta_imagens": "imagens",
+  "max_imagens": 10,
+  "moeda": "BRL",
+  "tipo_anuncio_padrao": "gold_special",
+  "marca_propria": "Minha Marca",
+  "marcas_bloqueadas": ["marcaconcorrente1", "marcaconcorrente2"],
+  "atributos_isentos_regra_texto": ["GTIN", "SELLER_SKU", "MPN", "EAN", "UPC", "BRAND"],
+  "palavras_proibidas_titulo": [
+    "frete grátis", "promoção", "oferta", "desconto", "liquidação",
+    "envio imediato", "pronta entrega", "mais vendido", "menor preço", "barato"
+  ]
+}

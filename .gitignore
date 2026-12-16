@@ -1,0 +1,13 @@
+# Segredos
+*.env
+!credenciais.exemplo.env
+token.json
+
+# Dados de uso
+saida/
+imagens/
+produtos.csv
+
+# Python
+__pycache__/
+*.pyc

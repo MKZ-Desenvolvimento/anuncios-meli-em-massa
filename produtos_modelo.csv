@@ -1,0 +1,3 @@
+sku;tipo;nome_base;semente;categoria_id;catalog_product_id;preco;estoque;tipo_anuncio;condicao;marca;modelo;gtin;pasta_imagens;titulo;descricao;attr:COLOR;attr:MATERIAL
+SKU-0001;lista;Kit 3 Potes Herméticos de Vidro;pote hermetico vidro;;;89,90;20;gold_special;new;Minha Marca;Potes Vidro Tampa Bambu 3pç;;;;;Transparente;Vidro
+SKU-0002;catalogo;Jogo de Panelas Antiaderente 5 Peças;jogo de panelas antiaderente;;;349,90;10;gold_pro;new;Minha Marca;Jogo Panelas Antiaderente 5pç;7890000000000;;;;Preto;Alumínio
